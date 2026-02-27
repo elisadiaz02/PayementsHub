@@ -1,0 +1,58 @@
+import type { MerchantProfiles } from "@/lib/types";
+
+export const merchants: MerchantProfiles = {
+  ecommerce: {
+    name: "E-commerce",
+    icon: "🛒",
+    monthlyVolume: 2400000,
+    currentAuthRate: 0.873,
+    currentFraudRate: 0.018,
+    currentProcessingCost: 41200,
+    falseDeclineRate: 0.048,
+    avgTransactionValue: 85,
+    customerLTV: 2400,
+    optimized: {
+      authRateWithBoost: 0.921,
+      authRateWithRetries: 0.944,
+      fraudRateOptimized: 0.016,
+      falseDeclineRateOptimized: 0.019,
+      processingCostOptimized: 38800,
+    },
+  },
+  saas: {
+    name: "SaaS",
+    icon: "💻",
+    monthlyVolume: 1800000,
+    currentAuthRate: 0.891,
+    currentFraudRate: 0.012,
+    currentProcessingCost: 28400,
+    falseDeclineRate: 0.038,
+    avgTransactionValue: 299,
+    customerLTV: 4200,
+    optimized: {
+      authRateWithBoost: 0.934,
+      authRateWithRetries: 0.951,
+      fraudRateOptimized: 0.011,
+      falseDeclineRateOptimized: 0.014,
+      processingCostOptimized: 26100,
+    },
+  },
+  marketplace: {
+    name: "Marketplace",
+    icon: "🏪",
+    monthlyVolume: 5200000,
+    currentAuthRate: 0.862,
+    currentFraudRate: 0.024,
+    currentProcessingCost: 78500,
+    falseDeclineRate: 0.055,
+    avgTransactionValue: 62,
+    customerLTV: 1800,
+    optimized: {
+      authRateWithBoost: 0.908,
+      authRateWithRetries: 0.932,
+      fraudRateOptimized: 0.021,
+      falseDeclineRateOptimized: 0.022,
+      processingCostOptimized: 72100,
+    },
+  },
+};
