@@ -24,8 +24,8 @@ This is a portfolio project by **[Elisa Diaz](https://www.linkedin.com/in/elisa-
 ## Run Locally
 
 ```bash
-git clone https://github.com/elisadiaz02/payment-health-check.git
-cd payment-health-check
+git clone https://github.com/elisadiaz02/payement-health-check.git
+cd payement-health-check
 npm install
 npm run dev
 ```
