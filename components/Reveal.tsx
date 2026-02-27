@@ -105,7 +105,7 @@ export default function Reveal({ onBack }: RevealProps) {
               Email
             </a>
             <a
-              href="/Elisa-Diaz-Resume-2026.docx"
+              href="/Elisa-Diaz-Resume-Feb2026.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-full border border-border bg-background px-6 py-3 text-sm font-medium text-foreground transition-colors hover:bg-secondary"
