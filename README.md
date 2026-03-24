@@ -2,7 +2,7 @@
 
 An interactive web experience that demonstrates how payments intelligence recovers lost revenue for online businesses.
 
-**[Live Demo →](#)** *(update with Vercel URL)*
+**[Live Demo →](#)** *(https://payement-health-check.vercel.app)*
 
 ---
 
